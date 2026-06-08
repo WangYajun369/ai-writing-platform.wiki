@@ -1,6 +1,6 @@
 # TimeWrite（智写时光）Wiki
 
-> 跨平台桌面端小说写作软件 —— Tauri v2 + React 18 + TipTap
+> 跨平台桌面端小说AI写作软件 —— Tauri v2 + React 18 + TipTap
 
 欢迎来到 TimeWrite 的官方文档！TimeWrite 是一款面向网络小说作者和文学创作者的桌面写作工具，提供从书库管理、章节编辑到 AI 辅助创作的完整写作工作流。
 
