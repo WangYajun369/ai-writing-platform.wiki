@@ -8,10 +8,10 @@
 
 | 板块 | 说明 |
 |------|------|
-| [📖 用户指南](user-guide/quick-start) | 快速上手、各项功能使用说明 |
-| [✨ 功能特性](features/feature-list) | 完整功能清单与介绍 |
-| [🔧 开发文档](development/project-structure) | 项目结构、技术栈、状态管理、插件系统 |
-| [🏗️ 架构说明](architecture/overview) | 系统架构、AI 模块设计 |
+| [📖 用户指南](user-guide-quick-start) | 快速上手、各项功能使用说明 |
+| [✨ 功能特性](features-feature-list) | 完整功能清单与介绍 |
+| [🔧 开发文档](development-project-structure) | 项目结构、技术栈、状态管理、插件系统 |
+| [🏗️ 架构说明](architecture-overview) | 系统架构、AI 模块设计 |
 | [❓ 常见问题](FAQ) | 使用和开发常见问题解答 |
 | [📋 更新日志](CHANGELOG) | 版本发布历史 |
 
